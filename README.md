@@ -6,7 +6,7 @@ A simple Python program that calculates net monthly salary in AED.
 Net salary = basic salary + allowances - deductions
 
 ## How to run
-salary calculator.py
+python "salary calculator.py"
 
 ## Example
 ```
