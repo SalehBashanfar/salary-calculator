@@ -9,10 +9,12 @@ Net salary = basic salary + allowances - deductions
 python salary.py
 
 ## Example
+'''
 enter your basic salary: 10000
 enter your allowances: 2500
 enter your deductions: 500
 Net Salary: 12000.00 AED
+'''
 
 ## What I learned
 - Taking input from the user
